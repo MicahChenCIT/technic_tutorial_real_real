@@ -34,7 +34,7 @@ def get_db_connection():
         host='localhost', 
         database='technic_tutorial',
         user='postgres', 
-        password='J@r0naRaccoon')
+        password='')
     return conn
 
 def generate_user_id(thing:str):

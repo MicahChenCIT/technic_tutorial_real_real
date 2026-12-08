@@ -83,8 +83,18 @@
         <div class="field">
           <label class="label" for="su-pw">Password</label>
           <div class="row gap-8">
-            <input class="input" id="su-pw" name="password" type="password" autocomplete="new-password" style="flex:1 1 auto;min-width:0">
-            <button type="button" class="btn btn-ghost" data-toggle-pw="su-pw" aria-pressed="false">Show</button>
+            <input class="input" id="su-pw" name="password" type="password" aria-describedby="togglePassword" autocomplete="current-password" style="flex:1 1 auto;min-width:0">
+            <input type="checkbox" value="password" id="togglePassword" onclick="showPassword()">Show
+            <script>
+            function showPassword() {
+              let pw_ele = document.getElementById("su-pw");
+              if (pw_ele.type === "password") {
+                pw_ele.type = "text";
+              } else {
+                pw_ele.type = "password";
+             }
+            }
+            </script>
           </div>
           <span class="helper">At least 8 characters.</span>
           <span class="error" id="su-pw-err"></span>
