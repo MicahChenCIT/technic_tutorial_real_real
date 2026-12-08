@@ -81,15 +81,15 @@
             <a href="#" class="small" data-toast="Ask a CIT teacher to reset your password.">Forgot password?</a>
           </div>
           <div class="row gap-8">
-            <input class="input" id="si-pw" name="password" type="password" autocomplete="current-password" style="flex:1 1 auto;min-width:0">
+            <input class="input" id="si-pw" name="password" type="password" aria-describedby="togglePassword" autocomplete="current-password" style="flex:1 1 auto;min-width:0">
             <input type="checkbox" value="password" id="togglePassword" onclick="showPassword()">Show
             <script>
             function showPassword() {
-              var pw_ele = document.getElementById("si-pw");
+              let pw_ele = document.getElementById("si-pw");
               if (pw_ele.type === "password") {
                 pw_ele.type = "text";
               } else {
-                pw_ele.type = "si-pw";
+                pw_ele.type = "password";
              }
             }
             </script>
