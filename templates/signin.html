@@ -82,9 +82,19 @@
           </div>
           <div class="row gap-8">
             <input class="input" id="si-pw" name="password" type="password" autocomplete="current-password" style="flex:1 1 auto;min-width:0">
-            <button type="button" class="btn btn-ghost" data-toggle-pw="si-pw" aria-pressed="false">Show</button>
+            <input type="checkbox" value="password" id="togglePassword" onclick="showPassword()">Show
+            <script>
+            function showPassword() {
+              var pw_ele = document.getElementById("si-pw");
+              if (pw_ele.type === "password") {
+                pw_ele.type = "text";
+              } else {
+                pw_ele.type = "si-pw";
+             }
+            }
+            </script>
           </div>
-          <span class="error" id="si-pw-err"></span>
+          <span class="error" id="si-pw"></span>
         </div>
         <button type="submit" class="btn btn-primary btn-lg btn-block">Sign in</button>
         <p class="small muted" style="text-align:center">New here? <a href="../signup/" >Create an account</a></p>
@@ -93,6 +103,9 @@
 
     </div>
   </section>
-</main>
+
+
+
+  </main>
 </body>
 </html>
