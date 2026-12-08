@@ -34,7 +34,7 @@ def get_db_connection():
         host='localhost', 
         database='technic_tutorial',
         user='postgres', 
-        password='J@r0naRaccoon')
+        password='')
     return conn
 
 def generate_user_id(thing:str):
@@ -420,6 +420,3 @@ if __name__ == '__main__':
     #create_db(os.getenv('postgres_user'), os.getenv('postgres_password'), "dbname")
     #create_table(os.getenv('postgres_user'), os.getenv('postgres_password'), "dbname")
     app.run(debug=True)
-
-def showPassword():
-    togglePassword = driver.find_element
